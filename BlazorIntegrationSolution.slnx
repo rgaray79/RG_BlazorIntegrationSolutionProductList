@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/BlazorCLient/">
+    <Project Path="BlazorCLient/BlazorClient.csproj" />
+  </Folder>
+  <Project Path="BlazorAPI/BlazorAPI.csproj" />
+</Solution>
